@@ -74,6 +74,12 @@ activities = {
         "schedule": "Fridays, 3:30 PM - 4:30 PM",
         "max_participants": 20,
         "participants": []
+    },
+    "Music Club": {
+        "description": "Practice music and perform together",
+        "schedule": "Wednesdays, 3:30 PM - 4:30 PM",
+        "max_participants": 20,
+        "participants": []
     }
 }
 
